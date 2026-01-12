@@ -1,0 +1,59 @@
+/* ============================================
+   ABOUT SECTION
+   ============================================ */
+
+.about {
+  background: var(--beige-gray);
+  position: relative;
+}
+
+/* About content now uses Bootstrap grid */
+.about-content {
+  /* Bootstrap handles the grid */
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.about-intro {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: var(--dark-charcoal);
+}
+
+.about-details {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--dark-charcoal);
+  opacity: 0.85;
+}
+
+.about-image-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-image {
+  width: 300px;
+  height: 300px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  transition: transform var(--transition-slow);
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+.about-image:hover {
+  transform: scale(1.05) rotate(2deg);
+}

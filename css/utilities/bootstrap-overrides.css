@@ -1,0 +1,53 @@
+/* ============================================
+   BOOTSTRAP OVERRIDES
+   Keep our custom design while using Bootstrap grid
+   ============================================ */
+
+/* Override Bootstrap container to match our max-width */
+.container {
+  max-width: 1200px;
+}
+
+/* Ensure Bootstrap rows and cols don't interfere with our styles */
+.row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.row > * {
+  padding-left: calc(var(--bs-gutter-x) * 0.5);
+  padding-right: calc(var(--bs-gutter-x) * 0.5);
+}
+
+/* Keep our custom button styles, not Bootstrap's */
+.btn-primary,
+.btn-secondary {
+  border: 2px solid transparent;
+}
+
+.btn-primary {
+  background: var(--primary-pink) !important;
+  border-color: var(--primary-pink) !important;
+  color: white !important;
+}
+
+.btn-primary:hover {
+  background: var(--secondary-pink) !important;
+  border-color: var(--secondary-pink) !important;
+}
+
+.btn-secondary {
+  background: transparent !important;
+  border-color: var(--primary-pink) !important;
+  color: var(--primary-pink) !important;
+}
+
+.btn-secondary:hover {
+  background: var(--primary-pink) !important;
+  color: white !important;
+}
+
+/* Ensure our custom styles take precedence */
+.nav-menu a.active {
+  color: var(--primary-pink) !important;
+}

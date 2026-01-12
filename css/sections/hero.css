@@ -1,0 +1,281 @@
+/* ============================================
+   HERO SECTION
+   ============================================ */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: var(--spacing-xl) var(--spacing-md) calc(var(--spacing-lg) + 60px);
+  overflow: visible;
+  background: rgba(224, 122, 154, 0.05);
+}
+
+/* Hero container now uses Bootstrap grid, so we remove grid styles */
+.hero-container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-image-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .hero-image-wrapper {
+    position: sticky;
+    top: 180px;
+    align-self: flex-start;
+    z-index: 20;
+    height: fit-content;
+    margin-top: var(--spacing-md);
+  }
+
+  .hero-image {
+    position: relative;
+    z-index: 20;
+  }
+
+  .hero-blob {
+    position: absolute;
+    z-index: 0;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-buttons {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+.hero-blob {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: linear-gradient(
+    135deg,
+    var(--primary-pink) 0%,
+    var(--secondary-pink) 100%
+  );
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+  opacity: 0.15;
+  animation: blob-animation 20s ease-in-out infinite;
+  z-index: 0;
+}
+
+@keyframes blob-animation {
+  0%,
+  100% {
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    transform: translate(0, 0) scale(1);
+  }
+  25% {
+    border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%;
+    transform: translate(20px, -20px) scale(1.1);
+  }
+  50% {
+    border-radius: 30% 70% 70% 30% / 70% 30% 30% 70%;
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  75% {
+    border-radius: 70% 30% 30% 70% / 30% 70% 70% 30%;
+    transform: translate(10px, 10px) scale(1.05);
+  }
+}
+
+.hero-image {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  border-radius: 35% 65% 70% 30% / 40% 30% 70% 60%;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  z-index: 1;
+  transition: transform var(--transition-slow);
+  background: linear-gradient(
+    135deg,
+    var(--beige-gray),
+    rgba(224, 122, 154, 0.2)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero-image::after {
+  content: "Photo à ajouter";
+  position: absolute;
+  color: var(--dark-charcoal);
+  font-weight: 500;
+  text-align: center;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-image:has(img)::after {
+  display: none;
+}
+
+.hero-image:hover {
+  transform: scale(1.03);
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  align-items: center;
+  text-align: center;
+}
+
+@media (min-width: 992px) {
+  .hero-content {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+.hero-name {
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  font-weight: 700;
+  color: var(--dark-charcoal);
+  line-height: 1.1;
+  animation: fade-in-up 0.8s ease-out;
+}
+
+.hero-subtitle {
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  color: var(--primary-pink);
+  font-weight: 500;
+  animation: fade-in-up 0.8s ease-out 0.2s both;
+}
+
+.hero-tagline {
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  color: var(--dark-charcoal);
+  opacity: 0.8;
+  max-width: 600px;
+  line-height: 1.7;
+  animation: fade-in-up 0.8s ease-out 0.4s both;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-sm);
+  animation: fade-in-up 0.8s ease-out 0.6s both;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .hero-buttons {
+    justify-content: flex-start;
+  }
+}
+
+.hero-scroll-indicator {
+  position: absolute;
+  bottom: var(--spacing-md);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xs);
+  color: var(--primary-pink);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  z-index: 10;
+  transition: opacity var(--transition-normal), transform var(--transition-normal);
+  animation: bounce 2s infinite;
+  user-select: none;
+  pointer-events: auto;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hero-scroll-indicator:hover {
+  opacity: 0.8;
+  transform: translateX(-50%) translateY(5px);
+}
+
+.hero-scroll-indicator span {
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.scroll-arrow {
+  width: 2px;
+  height: 30px;
+  background: var(--primary-pink);
+  position: relative;
+  transition: height var(--transition-normal);
+}
+
+.scroll-arrow::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -4px;
+  width: 10px;
+  height: 10px;
+  border-right: 2px solid var(--primary-pink);
+  border-bottom: 2px solid var(--primary-pink);
+  transform: rotate(45deg);
+  transition: transform var(--transition-normal);
+}
+
+.hero-scroll-indicator:hover .scroll-arrow {
+  height: 35px;
+}
+
+.hero-scroll-indicator:hover .scroll-arrow::after {
+  transform: rotate(45deg) translateY(2px);
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(10px);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

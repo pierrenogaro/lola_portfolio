@@ -1,0 +1,351 @@
+/* ============================================
+   RESPONSIVE DESIGN WITH BOOTSTRAP
+   ============================================ */
+
+/* Bootstrap handles most responsive, we just add custom overrides */
+
+/* Override Bootstrap container max-width for larger screens */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
+/* Custom adjustments for mobile */
+@media (max-width: 768px) {
+  .nav-container {
+    justify-content: space-between;
+  }
+
+  .nav-logo {
+    margin-right: auto;
+    margin-left: 0;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 70px;
+    right: -100%;
+    left: auto;
+    width: 100%;
+    height: calc(100vh - 70px);
+    background: var(--light-off-white);
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: var(--spacing-lg);
+    gap: var(--spacing-md);
+    transition: right var(--transition-normal);
+    box-shadow: var(--shadow-lg);
+    backdrop-filter: blur(20px);
+    order: 3;
+  }
+
+  .nav-menu.active {
+    right: 0;
+    left: auto;
+  }
+
+  .nav-toggle {
+    display: flex;
+    margin-left: auto;
+    margin-right: 0;
+  }
+
+  .nav-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+  }
+
+  .nav-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+
+  .hero {
+    padding-top: 100px;
+    padding-bottom: calc(var(--spacing-lg) + 70px);
+    min-height: calc(100vh - 70px);
+  }
+
+  .hero-container {
+    margin-bottom: var(--spacing-sm);
+  }
+
+  .hero-image {
+    width: 280px;
+    height: 280px;
+  }
+
+  .hero-blob {
+    width: 350px;
+    height: 350px;
+  }
+
+  .hero-scroll-indicator {
+    display: none;
+  }
+
+  .hero-scroll-indicator span {
+    font-size: 0.7rem;
+    letter-spacing: 0.4px;
+  }
+
+  .scroll-arrow {
+    height: 25px;
+    width: 1.5px;
+  }
+
+  .scroll-arrow::after {
+    width: 8px;
+    height: 8px;
+    left: -3.5px;
+    border-width: 1.5px;
+  }
+
+  .hero-scroll-indicator:hover .scroll-arrow,
+  .hero-scroll-indicator:active .scroll-arrow {
+    height: 28px;
+  }
+
+  .hero-scroll-indicator:active {
+    opacity: 0.7;
+    transform: translateX(-50%) translateY(3px);
+  }
+
+  .about-image {
+    width: 250px;
+    height: 250px;
+    margin: 0 auto;
+  }
+
+  .formation-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .formation-logo {
+    width: 220px;
+    height: 220px;
+    min-width: 220px;
+    margin: 0 auto;
+  }
+
+  .timeline::before {
+    display: none;
+  }
+
+  .timeline-item {
+    justify-content: center !important;
+  }
+
+  .timeline-item-left,
+  .timeline-item-right {
+    transform: translateX(0);
+  }
+
+  .timeline-item-left.visible,
+  .timeline-item-right.visible {
+    transform: translateX(0);
+  }
+
+  .timeline-marker {
+    display: none;
+  }
+
+  .timeline-content {
+    width: 100%;
+    max-width: none;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    text-align: center !important;
+    padding: var(--spacing-md);
+  }
+
+  .timeline-item-left .timeline-content,
+  .timeline-item-right .timeline-content {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .timeline-content:hover {
+    transform: translateX(3px) translateY(-2px) scale(1.01) !important;
+  }
+
+  .timeline-item-right .timeline-content:hover .experience-title {
+    transform: translateX(3px) !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    padding-bottom: calc(var(--spacing-md) + 60px);
+    min-height: auto;
+  }
+
+  .hero-container {
+    margin-bottom: var(--spacing-xs);
+  }
+
+  .hero-image {
+    width: 240px;
+    height: 240px;
+  }
+
+  .hero-blob {
+    width: 300px;
+    height: 300px;
+  }
+
+  .hero-scroll-indicator {
+    display: none;
+  }
+
+  .hero-scroll-indicator span {
+    font-size: 0.65rem;
+    letter-spacing: 0.3px;
+  }
+
+  .scroll-arrow {
+    height: 20px;
+    width: 1.5px;
+  }
+
+  .scroll-arrow::after {
+    width: 7px;
+    height: 7px;
+    left: -3px;
+    border-width: 1.5px;
+  }
+
+  .hero-scroll-indicator:hover .scroll-arrow,
+  .hero-scroll-indicator:active .scroll-arrow {
+    height: 23px;
+  }
+
+  .hero-scroll-indicator:active {
+    opacity: 0.7;
+    transform: translateX(-50%) translateY(2px);
+  }
+
+  .about-image {
+    width: 220px;
+    height: 220px;
+  }
+
+  .formation-logo {
+    width: 180px;
+    height: 180px;
+  }
+
+  .timeline::before {
+    display: none;
+  }
+
+  .timeline-marker {
+    display: none;
+  }
+
+  .timeline-content {
+    width: 100%;
+    max-width: none;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    text-align: center !important;
+    padding: var(--spacing-sm);
+  }
+
+  .timeline-item-left .timeline-content,
+  .timeline-item-right .timeline-content {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
+
+/* Typography responsive improvements */
+@media (max-width: 768px) {
+  .hero-name {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+  }
+
+  .hero-subtitle {
+    font-size: clamp(0.95rem, 2.5vw, 1.25rem);
+  }
+
+  .hero-tagline {
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+  }
+
+  .section-title {
+    font-size: clamp(1.75rem, 5vw, 2.5rem);
+  }
+
+  .about-intro {
+    font-size: clamp(1rem, 3vw, 1.15rem);
+  }
+
+  .about-details {
+    font-size: clamp(0.95rem, 2.5vw, 1rem);
+  }
+
+  .experience-title {
+    font-size: clamp(1.25rem, 4vw, 1.5rem);
+  }
+
+  .experience-company {
+    font-size: clamp(0.95rem, 2.5vw, 1rem);
+  }
+
+  .experience-description {
+    font-size: clamp(0.85rem, 2vw, 0.95rem);
+  }
+
+  .nav-logo {
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-name {
+    font-size: clamp(1.75rem, 7vw, 2.5rem);
+  }
+
+  .hero-subtitle {
+    font-size: clamp(0.9rem, 3vw, 1.1rem);
+  }
+
+  .hero-tagline {
+    font-size: clamp(0.85rem, 2.5vw, 1rem);
+  }
+
+  .section-title {
+    font-size: clamp(1.5rem, 6vw, 2rem);
+  }
+
+  .about-intro {
+    font-size: clamp(0.95rem, 3.5vw, 1.1rem);
+  }
+
+  .about-details {
+    font-size: clamp(0.9rem, 3vw, 1rem);
+  }
+
+  .experience-title {
+    font-size: clamp(1.1rem, 5vw, 1.35rem);
+  }
+
+  .experience-company {
+    font-size: clamp(0.9rem, 3vw, 0.95rem);
+  }
+
+  .experience-description {
+    font-size: clamp(0.8rem, 2.5vw, 0.9rem);
+  }
+
+  .nav-logo {
+    font-size: clamp(1rem, 4vw, 1.3rem);
+  }
+}

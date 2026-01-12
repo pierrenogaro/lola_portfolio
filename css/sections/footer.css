@@ -1,0 +1,103 @@
+/* ============================================
+   FOOTER
+   ============================================ */
+
+.footer {
+  background: linear-gradient(135deg, var(--dark-charcoal) 0%, #2a2a3a 100%);
+  color: var(--light-off-white);
+  padding: var(--spacing-lg) var(--spacing-md);
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--primary-pink),
+    transparent
+  );
+}
+
+/* Footer content now uses Bootstrap grid */
+.footer-content {
+  /* Bootstrap handles the grid */
+}
+
+.footer-main {
+  /* Bootstrap handles the grid */
+}
+
+.footer-title {
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-sm);
+  color: var(--primary-pink);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .footer-title {
+    text-align: center;
+  }
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.footer-email,
+.footer-linkedin {
+  margin: 0;
+}
+
+.footer-email a,
+.footer-linkedin a {
+  color: var(--light-off-white);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+}
+
+.footer-icon {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.footer-separator {
+  display: none;
+}
+
+.footer-copyright {
+  opacity: 0.8;
+  font-size: 0.95rem;
+  color: var(--light-off-white);
+  letter-spacing: 0.5px;
+  text-align: right;
+  min-width: 200px;
+}
+
+@media (max-width: 768px) {
+  .footer-copyright {
+    text-align: center;
+    margin-top: var(--spacing-md);
+  }
+}
+
+.footer-copyright p {
+  margin: 0;
+}

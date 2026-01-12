@@ -1,0 +1,28 @@
+/* ============================================
+   MAIN STYLESHEET
+   Imports all CSS modules
+   ============================================ */
+
+/* Base */
+@import url("base/variables.css");
+@import url("base/reset.css");
+@import url("base/typography.css");
+
+/* Components */
+@import url("components/navigation.css");
+@import url("components/buttons.css");
+@import url("components/cards.css");
+
+/* Sections */
+@import url("sections/common.css");
+@import url("sections/hero.css");
+@import url("sections/about.css");
+@import url("sections/formation.css");
+@import url("sections/experiences.css");
+@import url("sections/passions.css");
+@import url("sections/footer.css");
+
+/* Utilities */
+@import url("utilities/bootstrap-overrides.css");
+@import url("utilities/responsive.css");
+@import url("utilities/accessibility.css");

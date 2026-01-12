@@ -1,0 +1,45 @@
+/* ============================================
+   CARDS & TAGS
+   ============================================ */
+
+.tag {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  background: linear-gradient(
+    135deg,
+    rgba(224, 122, 154, 0.15),
+    rgba(201, 94, 133, 0.1)
+  );
+  color: var(--primary-pink);
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid rgba(224, 122, 154, 0.2);
+  transition: all var(--transition-normal);
+}
+
+.tag:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(224, 122, 154, 0.25),
+    rgba(201, 94, 133, 0.2)
+  );
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(224, 122, 154, 0.2);
+}
+
+.placeholder-img {
+  background: linear-gradient(
+    135deg,
+    var(--beige-gray),
+    rgba(224, 122, 154, 0.2)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--dark-charcoal);
+  font-weight: 500;
+  text-align: center;
+  padding: var(--spacing-sm);
+  border: 2px dashed rgba(224, 122, 154, 0.3);
+}

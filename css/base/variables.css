@@ -1,0 +1,40 @@
+/* ============================================
+   CSS VARIABLES
+   ============================================ */
+
+:root {
+  /* Color Palette */
+  --primary-pink: #e07a9a;
+  --secondary-pink: #c95e85;
+  --dark-charcoal: #1f1f2e;
+  --light-off-white: #fdfaf7;
+  --beige-gray: #f5f0ea;
+  --gold-accent: #d4af37;
+
+  /* Typography */
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(31, 31, 46, 0.08);
+  --shadow-md: 0 4px 16px rgba(31, 31, 46, 0.12);
+  --shadow-lg: 0 8px 32px rgba(31, 31, 46, 0.16);
+
+  /* Border Radius */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 50%;
+}
